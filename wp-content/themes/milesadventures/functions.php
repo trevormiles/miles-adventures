@@ -49,6 +49,8 @@ function crb_attach_custom_fields() {
         ->add_fields( array(
             Field::make( 'date', 'crb_start_date', __( 'Start Date' ) )->set_required( true ),
             Field::make( 'date', 'crb_end_date', __( 'End Date' ) )->set_required( true ),
+            Field::make( 'text', 'crb_latitude', __( 'Latitude' ) )->set_width( 50 )->set_required(),
+            Field::make( 'text', 'crb_longitude', __( 'Longitude' ) )->set_width( 50 )->set_required(),
             Field::make( 'textarea', 'crb_description', __( 'Description' ) )->set_required( true ),
             Field::make( 'image', 'crb_featured_image', __( 'Featured Image' ) ),
             Field::make( 'text', 'crb_section_title', __( 'Section Title' ) )->set_width( 50 ),
