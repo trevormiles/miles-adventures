@@ -1,6 +1,7 @@
 import { ComponentLoader } from "@bythepixel/component-loader";
 import InViewSrc from "@bythepixel/in-view-src";
 import HeaderNav from "@Core/components/headerNav";
+import PastAdventuresGlobe from "@Front/components/pastAdventuresGlobe";
 // import AOS from 'aos';
 // import 'aos/dist/aos.css';
 import PhotoSwipeLightbox from "Photoswipe/dist/photoswipe-lightbox.esm.js";
@@ -11,7 +12,8 @@ import 'PhotoswipeDynamicCaptionPlugin/photoswipe-dynamic-caption-plugin.css';
 
 window.global = new ComponentLoader(document, [
   InViewSrc,
-  HeaderNav
+  HeaderNav,
+  PastAdventuresGlobe
 ]);
 
 // Temporarily commenting out due to problems

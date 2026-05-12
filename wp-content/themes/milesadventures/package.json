@@ -24,6 +24,9 @@
     "aos": "^3.0.0-beta.6",
     "core-js": "^3.25.2",
     "photoswipe": "^5.4.2",
-    "photoswipe-dynamic-caption-plugin": "^1.2.7"
+    "photoswipe-dynamic-caption-plugin": "^1.2.7",
+    "three": "^0.184.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   }
 }
